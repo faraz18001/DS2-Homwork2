@@ -4,7 +4,7 @@
 
 LinearProbingTable::LinearProbingTable(size_t size) : BaseHashTable(size) {}
 
-bool LinearProbingTable::probeCount(int key) {
+bool LinearProbingTable::insert(int key) {
     if (size == capacity) {
         return false;
     }
@@ -76,4 +76,6 @@ bool LinearProbingTable::remove(int key) {
 
             return true;
         }
-    };
+    }
+    return false;
+}
